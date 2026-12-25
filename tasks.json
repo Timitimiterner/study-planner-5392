@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "subject": "Тестирование ПО",
+    "title": "Практическая работа № 4 — Фиксация дефектов в Mantis",
+    "deadline": "2026-12-25",
+    "priority": "high",
+    "status": "done"
+  },
+  {
+    "id": 2,
+    "subject": "Тестирование ПО",
+    "title": "Практическая работа № 5 — Организация репозитория в GitHub",
+    "deadline": "2026-12-26",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": 3,
+    "subject": "Базы данных",
+    "title": "Лабораторная работа № 5 — Оптимизация SQL-запросов",
+    "deadline": "2026-12-28",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": 4,
+    "subject": "Веб-технологии",
+    "title": "Защита курсового прототипа интерфейса",
+    "deadline": "2026-12-29",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": 5,
+    "subject": "Операционные системы",
+    "title": "Отчет по лабораторной работе — Планировщик процессов",
+    "deadline": "2026-12-23",
+    "priority": "low",
+    "status": "todo"
+  }
+]
